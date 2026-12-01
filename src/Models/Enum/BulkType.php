@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace src\Models\Enum;
+namespace Src\Models\Enum;
 
 enum BulkType: string
 {
