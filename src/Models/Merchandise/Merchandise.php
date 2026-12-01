@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace src\Models\Merchandise;
+namespace Src\Models\Merchandise;
 
 abstract class Merchandise
 {
