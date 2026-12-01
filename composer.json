@@ -1,0 +1,15 @@
+{
+    "name": "lesti/speedy",
+    "autoload": {
+        "psr-4": {
+            "Lesti\\Speedy\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Corentin",
+            "email": "lesticcorentin@gmail.com"
+        }
+    ],
+    "require": {}
+}
