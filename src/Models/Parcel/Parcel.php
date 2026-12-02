@@ -52,5 +52,4 @@ class Parcel
         return $this->status;
     }
 
-
 }
