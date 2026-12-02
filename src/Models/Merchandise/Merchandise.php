@@ -20,4 +20,10 @@ abstract class Merchandise
     }
 
     abstract public function getTechnicalSheet(): string;
+
+    public function getWeightKg(): float
+    {   
+       return $this->weightKg;
+       
+    }
 }
