@@ -2,7 +2,7 @@
     "name": "lesti/speedy",
     "autoload": {
         "psr-4": {
-            "Lesti\\Speedy\\": "src/"
+            "Src\\": "Src/"
         }
     },
     "authors": [
