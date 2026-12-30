@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Src\Models\Merchandise;
 
-use src\Models\Enum\BulkType;
+use Src\Models\Enum\BulkType;
 
 class RawMaterial extends Merchandise 
 {
