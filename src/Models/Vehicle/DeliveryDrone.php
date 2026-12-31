@@ -38,9 +38,7 @@ class DeliveryDrone extends Vehicle implements Rechargeable
         if ($parcel->IsFragile() && $instance->isStrongWindAlert()) {
             throw new LogisticsException('Colis fragile le drone ne peux pas le charger');
         }
-
         parent::loadParcel($parcel);
-
     }
 
 
