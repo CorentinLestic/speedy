@@ -13,7 +13,7 @@ class ManufacturedProduct extends Merchandise
     public function __construct(string $barCode, bool $requiresCustomsDuties, float $vatRate, string $reference, float $weightKg, float $volumeM3, float $declaredValue)
     {
         parent::__construct($reference, $weightKg, $volumeM3, $declaredValue);
-        $this->$barCode = $barCode;
+        $this->barCode = $barCode;
         $this->requiresCustomsDuties = $requiresCustomsDuties;
         $this->vatRate = $vatRate;
     }
